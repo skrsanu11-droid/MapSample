@@ -14,4 +14,8 @@ Hover to see coordinates, click a named feature for details, and use **Current G
 
 The map is derived from the [Protomaps basemap](https://docs.protomaps.com/basemaps/downloads) and [OpenStreetMap](https://www.openstreetmap.org/copyright). Native data ends at zoom 15. Higher zoom levels enlarge the available detail.
 
-The runtime folder and large map archives are ignored by Git. They must be transferred separately to another computer.
+## Windows runtime and offline map
+
+The repository includes the deployed executable, Qt and MinGW DLLs, and Qt plugins in `runtime`. The India MBTiles archive is stored in Git LFS parts in `maps` because it exceeds the per-file limit on some GitHub plans.
+
+After cloning, install Git LFS and run `git lfs pull` from the repository root. Then run `python qtmap/restore_map.py` from the repository root to restore the archive into `qtmap/runtime`. The script checks its size and SHA-256. Launch `qtmap/runtime/qmap-detail.exe`.

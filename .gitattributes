@@ -1,0 +1,1 @@
+qtmap/maps/*.part* filter=lfs diff=lfs merge=lfs -text

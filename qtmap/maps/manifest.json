@@ -1,0 +1,10 @@
+{
+  "name": "india-20261222.mbtiles",
+  "size": 4143964160,
+  "sha256": "276676ef46ef614bc2a15aea406417e5cba34a805492e467d86424ec577dd27a",
+  "parts": [
+    "india-20261222.mbtiles.part001",
+    "india-20261222.mbtiles.part002",
+    "india-20261222.mbtiles.part003"
+  ]
+}
