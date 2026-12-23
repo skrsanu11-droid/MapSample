@@ -1,0 +1,11 @@
+runtime/
+build*/
+*.pro.user*
+*.o
+*.obj
+*.exe
+*.dll
+*.mbtiles
+*.pmtiles
+Makefile*
+.qmake.stash
